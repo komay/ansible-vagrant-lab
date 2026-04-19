@@ -1,0 +1,11 @@
+# Serveur web Nginx
+[web]
+192.168.56.10
+
+# Serveur Mariadb
+[db]
+192.168.56.11
+
+# Load balancer avec HAProxy
+[lb]
+192.168.56.12
